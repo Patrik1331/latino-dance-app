@@ -14,7 +14,7 @@ approval queue for the admin.
 | --- | --- | --- |
 | `frontend/` | Angular (standalone components, mobile first) | Cloudflare Pages |
 | `backend/` | Node.js + Express + TypeScript, Drizzle ORM | Docker on a DigitalOcean droplet, behind Cloudflare |
-| Database | PostgreSQL | Docker on the same droplet |
+| Database | PostgreSQL | PROD: own database in the CRM's PostgreSQL container; DEV/E2E: own container |
 | `scanner/` | Claude Code CLI + Playwright MCP, run by Windows Task Scheduler | The admin's PC |
 | `e2e/` | Playwright end-to-end tests (desktop and mobile) | Local Docker E2E stack, CI |
 | `docker/` | Compose files for DEV and E2E stacks | Local |
