@@ -45,4 +45,10 @@ The full process is in [CLAUDE.md](CLAUDE.md).
 
 ## License
 
-[MIT](LICENSE). Every package in this repository (`backend/`, `frontend/`, `scanner/`, `e2e/`) uses the same license.
+[PolyForm Noncommercial 1.0.0](LICENSE.md). The code is public: anyone may read it, learn from it
+and use it for noncommercial purposes. Commercial use needs a separate license from the copyright
+holder. Every package in this repository (`backend/`, `frontend/`, `scanner/`, `e2e/`) uses the
+same license (`"license": "PolyForm-Noncommercial-1.0.0"` in each `package.json`).
+
+Third-party dependencies keep their own licenses. Only dependencies with permissive licenses
+(MIT, Apache-2.0, BSD, ISC, PostgreSQL and similar) are allowed; CI blocks copyleft licenses such as GPL.
