@@ -1,0 +1,23 @@
+# Roadmap - Phase 0 (v0.0.0): Skeleton
+
+Goal: a repository where every later feature can be built, tested and reviewed the same way.
+
+## Issues
+
+| Issue | Branch | Depends on | Content |
+| --- | --- | --- | --- |
+| #1 Bootstrap repo | `feature/boot` | - | Layout, README, CLAUDE.md, docs, PR and issue templates |
+| #2 API skeleton | `feature/be` | #1 | Express + TS + Drizzle + PostgreSQL, health endpoint, Dockerfile, Vitest |
+| #3 Frontend skeleton | `feature/fe` | #1 | Angular standalone, design tokens from the artifact, API client, nginx image |
+| #4 DEV + E2E stacks | `feature/docker` | #2, #3 | Compose files, `scripts/e2e-fresh.sh`, Playwright desktop + mobile |
+| #5 CI gates | `feature/ci` | #2, #3 | Tests, type checks, gitleaks, Semgrep, Trivy, Dependabot |
+
+#2 and #3 run in parallel once #1 is merged. #4 and #5 run in parallel once #2 and #3 are merged.
+
+## Decisions
+- Stack mirrors personal-crm: Angular, Node 24 + Express, PostgreSQL, Drizzle, Docker, Vitest, Playwright.
+- The frontend is hosted on Cloudflare Pages; the API and database on the existing droplet.
+
+## Done when
+- All five issues merged to `develop` after manual testing.
+- End-of-phase cycle passed, `develop` merged to `main`, tagged `v0.0.0`.
