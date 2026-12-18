@@ -15,7 +15,7 @@ owner's personal-crm lifecycle.
 - `develop`: integration. Features merge here first.
 - `feature/<key>`: one branch per issue, created from `develop`. The key is in the issue's Branch section.
 - `hotfix/*`: emergency fixes from `main`.
-- Never commit directly to `develop` or `main` (the very first bootstrap commit is the only exception).
+- Never commit directly to `develop` or `main` (the very first initial commit is the only exception).
 - Push every commit right away.
 
 ## Commits

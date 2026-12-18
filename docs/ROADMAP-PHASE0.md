@@ -6,7 +6,7 @@ Goal: a repository where every later feature can be built, tested and reviewed t
 
 | Issue | Branch | Depends on | Content |
 | --- | --- | --- | --- |
-| #1 Bootstrap repo | `feature/boot` | - | Layout, README, CLAUDE.md, docs, PR and issue templates |
+| #1 Repo setup | `feature/setup` | - | Layout, README, CLAUDE.md, docs, PR and issue templates |
 | #2 API skeleton | `feature/be` | #1 | Express + TS + Drizzle + PostgreSQL, health endpoint, Dockerfile, Vitest |
 | #3 Frontend skeleton | `feature/fe` | #1 | Angular standalone, design tokens from the artifact, API client, nginx image |
 | #4 DEV + E2E stacks | `feature/docker` | #2, #3 | Compose files, `scripts/e2e-fresh.sh`, Playwright desktop + mobile |
