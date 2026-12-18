@@ -36,6 +36,8 @@ owner's personal-crm lifecycle.
 8. **Gate 3:** the owner reviews and merges. Then delete the branch; leftover uncommitted changes are never committed without approval.
 
 Nothing is deployed or merged into `develop` without the owner's manual test and approval.
+When several issues of one wave are ready and don't overlap, the owner may test them together on one E2E build
+(each keeps its own branch and PR).
 
 ## End of phase
 1. Rebuild the E2E stack; owner approves visually.

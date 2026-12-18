@@ -38,10 +38,11 @@ The full process is in [CLAUDE.md](CLAUDE.md).
 | --- | --- | --- |
 | 0 | v0.0.0 | Skeleton: repo, API, frontend, Docker, CI |
 | 1 | v0.1.0 | Public agenda, mobile layout, import from the original artifact |
-| 2 | v0.2.0 | Accounts, going / not going, bookmarks, organizers and redactors |
+| 2 | v0.2.0 | Admin and redactor sign-in, organizers, redactors, app settings |
 | 3 | v0.3.0 | Scanner API with keys, signed requests and approval queue |
 | 4 | v0.4.0 | Scanner on the admin's PC |
 | 5 | v0.5.0 | Production on DigitalOcean + Cloudflare |
+| 6 | v0.6.0 | Dancer accounts, going / not going, bookmarks, email via Resend |
 
 ## License
 
