@@ -6,6 +6,10 @@ owner's personal-crm lifecycle.
 ## Language
 - Conversation with the owner: the owner's language. Code, comments, docs, commits: English.
 
+## Owner notes
+- Every note the owner gives about a task goes into that GitHub issue: as a comment marked
+  **Owner note (date)**, or by adjusting the description. Notes about future tasks are added the same way.
+
 ## Branches
 - `main`: releases only, tagged `v0.N.0` (Phase N).
 - `develop`: integration. Features merge here first.
@@ -37,8 +41,10 @@ Nothing is deployed or merged into `develop` without the owner's manual test and
 1. Rebuild the E2E stack; owner approves visually.
 2. UX critic review (WCAG 2.1 AA, axe, Lighthouse, mobile 360 px and 390 px). Fixes only with approval.
 3. Full unit + E2E run.
-4. Update README, docs and `package.json` versions.
-5. PR `develop` -> `main`, tag `v0.N.0` after approval.
+4. The phase's security audit issue: threat model update, OWASP ASVS checklist, scanner triage,
+   ZAP baseline. No open high or critical findings.
+5. Update README, docs and `package.json` versions.
+6. PR `develop` -> `main`, tag `v0.N.0` after approval.
 
 ## Pull requests
 - Body starts with the attribution lines, links the issue, and has a **Manual test checklist**:
@@ -61,6 +67,11 @@ Nothing is deployed or merged into `develop` without the owner's manual test and
 - Role checks on the server for every admin, redactor and user action.
 - `.env` files are never committed; `.env.example` files are.
 - Config comes from `.env` files and compose files, never from OS environment variables set by hand.
+
+## Data model
+- `docs/DATA-MODEL.md` is the source of truth for every table. Change it in the same PR as the migration.
+- Parallel branches: before opening a PR, rebase on `develop` and renumber a new migration if another
+  branch merged one with the same number first.
 
 ## Data safety
 - Never delete database data or volumes outside DEV/E2E. PROD is never torn down.
