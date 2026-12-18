@@ -42,3 +42,7 @@ The full process is in [CLAUDE.md](CLAUDE.md).
 | 3 | v0.3.0 | Scanner API with keys, signed requests and approval queue |
 | 4 | v0.4.0 | Scanner on the admin's PC |
 | 5 | v0.5.0 | Production on DigitalOcean + Cloudflare |
+
+## License
+
+[MIT](LICENSE). Every package in this repository (`backend/`, `frontend/`, `scanner/`, `e2e/`) uses the same license.
